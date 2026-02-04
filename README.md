@@ -1,4 +1,4 @@
-# etw-nuke
+# etwnuke
 
 A short script for clearing out open Event Tracing for Windows sessions.
 
